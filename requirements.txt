@@ -1,0 +1,19 @@
+# كل الحزم دي مجانية ومفتوحة المصدر.
+# نصّبها بـ: pip install -r requirements.txt
+# ملاحظة: موديلات Whisper والصور بتتنزل لوحدها عند أول تشغيل.
+
+# الصوت
+faster-whisper        # تفريغ الصوت لنص (MIT)
+noisereduce           # تنظيف الصوت (MIT)
+numpy                 # حسابات الصوت (BSD)
+soundfile             # قراءة وكتابة WAV (BSD)
+
+# الصور
+pillow                # معالجة الصور (MIT-CMU)
+rembg                 # إزالة الخلفية (MIT)
+diffusers             # توليد الصور (Apache-2.0)
+transformers          # موديلات Hugging Face (Apache-2.0)
+accelerate            # تسريع التشغيل (Apache-2.0)
+
+# الفيديو
+moviepy               # مونتاج بالبايثون (MIT)

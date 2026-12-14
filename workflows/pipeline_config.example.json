@@ -1,0 +1,10 @@
+{
+  "ollama_model": "qwen2.5:7b",
+  "tts_voice_model": "/path/to/voice.onnx",
+  "language": "ar",
+  "whisper_model": "small",
+  "image_model": "black-forest-labs/FLUX.1-schnell",
+  "video_size": "1920x1080",
+  "fps": 30,
+  "video_crf": 20
+}

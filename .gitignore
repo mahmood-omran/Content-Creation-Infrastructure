@@ -1,0 +1,20 @@
+# مخرجات المشاريع (صوت/صور/فيديو) - كبيرة ومش محتاجة تتحفظ
+projects/
+output/
+models/
+*.wav
+*.mp3
+*.mp4
+*.srt
+
+# إعدادات ومفاتيح محلية - عمرها ما تترفع
+.env
+.env.*
+*.key
+secrets.json
+
+# بيئة بايثون
+.venv/
+venv/
+__pycache__/
+*.pyc
